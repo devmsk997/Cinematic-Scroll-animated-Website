@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="48" viewBox="0 0 72 48" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Cinematic signal mark</title>
+  <desc id="desc">A bold flowing signal and scroll shaped icon designed for a dark cinematic interface.</desc>
+  <path fill="#D9FF67" fill-rule="evenodd" d="M17.77 12.45C27.24 5.83 44.57 5.76 56.54 11.73L50.54 19.02C41.72 14.7 31.5 14.6 25.48 18.06C22.94 19.52 22.54 21.06 25.16 22.1C28.08 23.27 34.18 21.83 39.96 21.43C47.55 20.91 54.05 22.6 57.07 27.55C60.64 33.41 56.12 39.16 49.72 42.18C39.86 46.84 24.23 44.08 14.85 36.71L21.24 29.77C28.87 35.62 39.58 37.58 46.53 34.51C49.52 33.19 49.94 31.42 47.34 30.37C44.36 29.18 38.44 30.54 32.7 30.9C24.82 31.4 18.12 29.77 14.98 24.76C11.39 19.02 15.49 14.04 17.77 12.45Z"/>
+  <path fill="#D9FF67" d="M57.7 6.1a3.9 3.9 0 1 1 0 7.8 3.9 3.9 0 0 1 0-7.8Z"/>
+  <path fill="#D9FF67" opacity=".62" d="M62.3 14.4a2.25 2.25 0 1 1 0 4.5 2.25 2.25 0 0 1 0-4.5Z"/>
+</svg>

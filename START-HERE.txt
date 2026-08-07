@@ -1,0 +1,6 @@
+1. Extract this ZIP.
+2. Open the folder in Sublime Text.
+3. Open index.html in the browser.
+4. Open VIDEO-CHECK.html to verify all six MP4 files.
+
+The current images, videos, copy, logo, phone and statistics are working demo placeholders. Replace them with the client's supplied assets before final delivery.
